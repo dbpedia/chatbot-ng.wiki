@@ -5,7 +5,7 @@
 [Final Application](https://tacoaccounttest.github.io/) <br> 
 **Please note all code/commits created in this repository were part of GSoC 2021. Please find the full commit list** [here](https://github.com/dbpedia/chatbot-ng/commits/main) <br>
 Please find [more information in the DBpedia forum](https://forum.dbpedia.org/t/modular-dbpedia-chatbot-gsoc-2021/953) and in the [blog of the project for more detailed information.](https://jayeshdesai4520.github.io/DBpedia-GSoC-2021/about) <br>
-If you want to setup this project you can follow the Instruction given in [README.md](https://github.com/jayeshdesai4520/chatbot-ng-internal/blob/main/README.md) file
+If you want to setup this project you can follow the Instruction given in [README.md](https://github.com/dbpedia/chatbot-ng/blob/main/README.md) file
 
 # Quick Links
 - [Qanary Framework](https://github.com/WDAqua/Qanary)
